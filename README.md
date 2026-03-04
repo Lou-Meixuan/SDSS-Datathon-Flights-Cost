@@ -82,7 +82,7 @@ notebooks/project.ipynb
 
 * Yao Chen
 * Samiha Ahsan
-* Lou Meixuan
+* Meixuan Lou
 * Soham Dhar Dhar
 
 ---
