@@ -90,4 +90,5 @@ notebooks/project.ipynb
 ## Notes
 
 This repository was created for academic and competition purposes as part of Datathon 2026.
-Corresponding presentation link: https://youtu.be/KWzrsHntXwc
+
+Presentation link: https://youtu.be/KWzrsHntXwc
